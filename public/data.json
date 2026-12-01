@@ -2,7 +2,7 @@
   "verdict": "Not yet.",
   "met": 0,
   "total": 4,
-  "updated": "2026-11-30T22:34:13.073Z",
+  "updated": "2026-12-01T16:04:36.541Z",
   "criteria": [
     {
       "id": "nvda",
@@ -11,13 +11,13 @@
       "why": "Nvidia is the purest public bet on AI. Every past tech bubble ended with its leader losing more than half its value (Cisco fell ~80% after 2000).",
       "op": "gte",
       "threshold": 50,
-      "value": 33.2,
-      "display": "33.2% below peak",
+      "value": 30.4,
+      "display": "30.4% below peak",
       "met": false,
-      "detail": "NVDA at $152.55 vs. all-time high of $228.38 (2026-09-01).",
+      "detail": "NVDA at $158.99 vs. all-time high of $228.38 (2026-09-01).",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/NVDA/history",
-      "fetchedAt": "2026-11-30T22:34:09.651Z",
+      "fetchedAt": "2026-12-01T16:04:34.098Z",
       "stale": false
     },
     {
@@ -27,13 +27,13 @@
       "why": "A bubble bursting drags the whole sector, not just one stock. The Nasdaq-100 fell 33% in 2022 and 83% after the dot-com peak.",
       "op": "gte",
       "threshold": 30,
-      "value": 11,
-      "display": "11.0% below peak",
+      "value": 9.8,
+      "display": "9.8% below peak",
       "met": false,
-      "detail": "Nasdaq-100 at 27,065 vs. all-time high of 30,409 (2026-07-01).",
+      "detail": "Nasdaq-100 at 27,419 vs. all-time high of 30,409 (2026-07-01).",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/%5ENDX/history",
-      "fetchedAt": "2026-11-30T22:34:09.651Z",
+      "fetchedAt": "2026-12-01T16:04:34.098Z",
       "stale": false
     },
     {
@@ -49,7 +49,7 @@
       "detail": "2026 Q3: $201.9B combined vs. $97.3B a year earlier.",
       "source": "SEC EDGAR filings",
       "sourceUrl": "https://www.sec.gov/edgar/search/",
-      "fetchedAt": "2026-11-30T22:34:09.651Z",
+      "fetchedAt": "2026-12-01T16:04:34.098Z",
       "stale": false
     },
     {
@@ -65,7 +65,7 @@
       "detail": "Median of 64 live H100 offers (range $1.73–$4.08).",
       "source": "Vast.ai GPU marketplace",
       "sourceUrl": "https://vast.ai/pricing",
-      "fetchedAt": "2026-11-30T22:34:09.651Z",
+      "fetchedAt": "2026-12-01T16:04:34.098Z",
       "stale": false
     }
   ]
