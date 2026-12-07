@@ -2,7 +2,7 @@
   "verdict": "Not yet.",
   "met": 0,
   "total": 4,
-  "updated": "2026-12-06T20:30:29.054Z",
+  "updated": "2026-12-07T02:32:46.411Z",
   "criteria": [
     {
       "id": "nvda",
@@ -17,7 +17,7 @@
       "detail": "NVDA at $138.81 vs. all-time high of $228.38 (2026-09-01).",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/NVDA/history",
-      "fetchedAt": "2026-12-06T20:30:26.017Z",
+      "fetchedAt": "2026-12-07T02:32:43.833Z",
       "stale": false
     },
     {
@@ -33,7 +33,7 @@
       "detail": "Nasdaq-100 at 26,895 vs. all-time high of 30,409 (2026-07-01).",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/%5ENDX/history",
-      "fetchedAt": "2026-12-06T20:30:26.017Z",
+      "fetchedAt": "2026-12-07T02:32:43.833Z",
       "stale": false
     },
     {
@@ -49,7 +49,7 @@
       "detail": "2026 Q3: $201.9B combined vs. $97.3B a year earlier.",
       "source": "SEC EDGAR filings",
       "sourceUrl": "https://www.sec.gov/edgar/search/",
-      "fetchedAt": "2026-12-06T20:30:26.017Z",
+      "fetchedAt": "2026-12-07T02:32:43.833Z",
       "stale": false
     },
     {
@@ -59,13 +59,13 @@
       "why": "If GPUs become nearly free to rent, the world built more AI capacity than anyone is willing to pay for — the classic overbuild of a bubble.",
       "op": "lt",
       "threshold": 1,
-      "value": 3.09,
-      "display": "$3.09 / GPU-hour",
+      "value": 3.37,
+      "display": "$3.37 / GPU-hour",
       "met": false,
-      "detail": "Median of 8 live H100 offers (range $2.27–$3.59).",
+      "detail": "Median of 9 live H100 offers (range $2.00–$4.32).",
       "source": "Vast.ai GPU marketplace",
       "sourceUrl": "https://vast.ai/pricing",
-      "fetchedAt": "2026-12-06T20:30:26.017Z",
+      "fetchedAt": "2026-12-07T02:32:43.833Z",
       "stale": false
     }
   ]
