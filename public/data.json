@@ -2,7 +2,7 @@
   "verdict": "Not yet.",
   "met": 0,
   "total": 4,
-  "updated": "2026-12-21T15:18:53.888Z",
+  "updated": "2026-12-22T00:34:44.667Z",
   "criteria": [
     {
       "id": "nvda",
@@ -11,13 +11,13 @@
       "why": "Nvidia is the purest public bet on AI. Every past tech bubble ended with its leader losing more than half its value (Cisco fell ~80% after 2000).",
       "op": "gte",
       "threshold": 50,
-      "value": 37.5,
-      "display": "37.5% below peak",
+      "value": 38.1,
+      "display": "38.1% below peak",
       "met": false,
-      "detail": "NVDA at $142.71 vs. all-time high of $228.38 (2026-09-01).",
+      "detail": "NVDA at $141.44 vs. all-time high of $228.38 (2026-09-01).",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/NVDA/history",
-      "fetchedAt": "2026-12-21T15:18:51.788Z",
+      "fetchedAt": "2026-12-22T00:34:42.435Z",
       "stale": false
     },
     {
@@ -27,13 +27,13 @@
       "why": "A bubble bursting drags the whole sector, not just one stock. The Nasdaq-100 fell 33% in 2022 and 83% after the dot-com peak.",
       "op": "gte",
       "threshold": 30,
-      "value": 8.7,
-      "display": "8.7% below peak",
+      "value": 8.3,
+      "display": "8.3% below peak",
       "met": false,
-      "detail": "Nasdaq-100 at 27,752 vs. all-time high of 30,409 (2026-07-01).",
+      "detail": "Nasdaq-100 at 27,898 vs. all-time high of 30,409 (2026-07-01).",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/%5ENDX/history",
-      "fetchedAt": "2026-12-21T15:18:51.788Z",
+      "fetchedAt": "2026-12-22T00:34:42.435Z",
       "stale": false
     },
     {
@@ -49,7 +49,7 @@
       "detail": "2026 Q3: $201.9B combined vs. $97.3B a year earlier.",
       "source": "SEC EDGAR filings",
       "sourceUrl": "https://www.sec.gov/edgar/search/",
-      "fetchedAt": "2026-12-21T15:18:51.788Z",
+      "fetchedAt": "2026-12-22T00:34:42.435Z",
       "stale": false
     },
     {
@@ -59,13 +59,13 @@
       "why": "If GPUs become nearly free to rent, the world built more AI capacity than anyone is willing to pay for — the classic overbuild of a bubble.",
       "op": "lt",
       "threshold": 1,
-      "value": 2.4,
-      "display": "$2.40 / GPU-hour",
+      "value": 2.72,
+      "display": "$2.72 / GPU-hour",
       "met": false,
-      "detail": "Median of 64 live H100 offers (range $1.60–$3.47).",
+      "detail": "Median of 8 live H100 offers (range $2.34–$3.38).",
       "source": "Vast.ai GPU marketplace",
       "sourceUrl": "https://vast.ai/pricing",
-      "fetchedAt": "2026-12-21T15:18:51.788Z",
+      "fetchedAt": "2026-12-22T00:34:42.435Z",
       "stale": false
     }
   ]
