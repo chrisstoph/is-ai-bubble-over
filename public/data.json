@@ -2,7 +2,7 @@
   "verdict": "Not yet.",
   "met": 0,
   "total": 4,
-  "updated": "2026-12-28T11:28:55.565Z",
+  "updated": "2026-12-28T22:27:36.660Z",
   "criteria": [
     {
       "id": "nvda",
@@ -14,10 +14,10 @@
       "value": 37.9,
       "display": "37.9% below peak",
       "met": false,
-      "detail": "NVDA at $141.83 vs. all-time high of $228.38 (2026-09-01).",
+      "detail": "NVDA at $141.85 vs. all-time high of $228.38 (2026-09-01).",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/NVDA/history",
-      "fetchedAt": "2026-12-28T11:28:53.529Z",
+      "fetchedAt": "2026-12-28T22:27:33.940Z",
       "stale": false
     },
     {
@@ -27,13 +27,13 @@
       "why": "A bubble bursting drags the whole sector, not just one stock. The Nasdaq-100 fell 33% in 2022 and 83% after the dot-com peak.",
       "op": "gte",
       "threshold": 30,
-      "value": 7.9,
-      "display": "7.9% below peak",
+      "value": 8.2,
+      "display": "8.2% below peak",
       "met": false,
-      "detail": "Nasdaq-100 at 28,004 vs. all-time high of 30,409 (2026-07-01).",
+      "detail": "Nasdaq-100 at 27,925 vs. all-time high of 30,409 (2026-07-01).",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/%5ENDX/history",
-      "fetchedAt": "2026-12-28T11:28:53.529Z",
+      "fetchedAt": "2026-12-28T22:27:33.940Z",
       "stale": false
     },
     {
@@ -49,7 +49,7 @@
       "detail": "2026 Q3: $201.9B combined vs. $97.3B a year earlier.",
       "source": "SEC EDGAR filings",
       "sourceUrl": "https://www.sec.gov/edgar/search/",
-      "fetchedAt": "2026-12-28T11:28:53.529Z",
+      "fetchedAt": "2026-12-28T22:27:33.940Z",
       "stale": false
     },
     {
@@ -59,13 +59,13 @@
       "why": "If GPUs become nearly free to rent, the world built more AI capacity than anyone is willing to pay for — the classic overbuild of a bubble.",
       "op": "lt",
       "threshold": 1,
-      "value": 2.33,
-      "display": "$2.33 / GPU-hour",
+      "value": 2.43,
+      "display": "$2.43 / GPU-hour",
       "met": false,
-      "detail": "Median of 64 live H100 offers (range $0.77–$3.90).",
+      "detail": "Median of 6 live H100 offers (range $0.77–$3.00).",
       "source": "Vast.ai GPU marketplace",
       "sourceUrl": "https://vast.ai/pricing",
-      "fetchedAt": "2026-12-28T11:28:53.529Z",
+      "fetchedAt": "2026-12-28T22:27:33.940Z",
       "stale": false
     }
   ]
