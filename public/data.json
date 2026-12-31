@@ -2,7 +2,7 @@
   "verdict": "Not yet.",
   "met": 0,
   "total": 4,
-  "updated": "2026-12-31T17:11:51.046Z",
+  "updated": "2026-12-31T23:36:26.623Z",
   "criteria": [
     {
       "id": "nvda",
@@ -14,10 +14,10 @@
       "value": 41,
       "display": "41.0% below peak",
       "met": false,
-      "detail": "NVDA at $134.72 vs. all-time high of $228.38 (2026-09-01).",
+      "detail": "NVDA at $134.85 vs. all-time high of $228.38 (2026-09-01).",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/NVDA/history",
-      "fetchedAt": "2026-12-31T17:11:49.192Z",
+      "fetchedAt": "2026-12-31T23:36:24.414Z",
       "stale": false
     },
     {
@@ -27,13 +27,13 @@
       "why": "A bubble bursting drags the whole sector, not just one stock. The Nasdaq-100 fell 33% in 2022 and 83% after the dot-com peak.",
       "op": "gte",
       "threshold": 30,
-      "value": 10.8,
-      "display": "10.8% below peak",
+      "value": 10.3,
+      "display": "10.3% below peak",
       "met": false,
-      "detail": "Nasdaq-100 at 27,115 vs. all-time high of 30,409 (2026-07-01).",
+      "detail": "Nasdaq-100 at 27,264 vs. all-time high of 30,409 (2026-07-01).",
       "source": "Yahoo Finance",
       "sourceUrl": "https://finance.yahoo.com/quote/%5ENDX/history",
-      "fetchedAt": "2026-12-31T17:11:49.192Z",
+      "fetchedAt": "2026-12-31T23:36:24.414Z",
       "stale": false
     },
     {
@@ -49,7 +49,7 @@
       "detail": "2026 Q3: $201.9B combined vs. $97.3B a year earlier.",
       "source": "SEC EDGAR filings",
       "sourceUrl": "https://www.sec.gov/edgar/search/",
-      "fetchedAt": "2026-12-31T17:11:49.192Z",
+      "fetchedAt": "2026-12-31T23:36:24.414Z",
       "stale": false
     },
     {
@@ -62,10 +62,10 @@
       "value": 2.34,
       "display": "$2.34 / GPU-hour",
       "met": false,
-      "detail": "Median of 64 live H100 offers (range $0.88–$4.05).",
+      "detail": "Median of 7 live H100 offers (range $2.08–$3.38).",
       "source": "Vast.ai GPU marketplace",
       "sourceUrl": "https://vast.ai/pricing",
-      "fetchedAt": "2026-12-31T17:11:49.192Z",
+      "fetchedAt": "2026-12-31T23:36:24.414Z",
       "stale": false
     }
   ]
